@@ -1,17 +1,30 @@
-# Mi experiencia · Congreso NEXT UTXJ 2026
+# Mi línea del tiempo · Congreso NEXT UTXJ 2026
 
-Portafolio estático creado con HTML, CSS y JavaScript. No requiere instalar dependencias.
+Portafolio web académico de Aylin Esteban Luna, estudiante de la Universidad Tecnológica de Xicotepec de Juárez. Presenta, por día, las conferencias y actividades en las que participé, junto con reflexiones y evidencias fotográficas.
 
-## Ejecutar
+## Visualizar la línea del tiempo
 
-Abre `index.html` en un navegador moderno. No requiere instalación ni servidor.
+La página publicada está disponible en:
 
-## Editar el contenido
+[https://aylin-luna.github.io/Practicas_BDN_240853/CongresoNEXT2026/](https://aylin-luna.github.io/Practicas_BDN_240853/CongresoNEXT2026/)
 
-Modifica `data.js` para cambiar el programa por día, nombres, horarios de inicio, temas, reflexiones y rutas de fotografías. La línea del tiempo indica que asistí a las conferencias impartidas, al taller “Houston, tenemos un bug” y a la demostración integradora; el martes solo indica que no me tocaba ir. El jueves aparecen únicamente la conferencia y el taller a los que asistí. La interfaz muestra solo la hora de inicio. Las evidencias están asociadas con los ponentes indicados en el programa y los nombres de archivo.
+También puedes abrir [index.html](index.html) directamente en un navegador moderno.
 
-Las fotografías de evidencia se relacionan con las actividades por el nombre del archivo y el contenido visible. El resto de archivos gráficos de `Evidencias/` no se muestra como evidencia personal de estas dos actividades.
+## Sobre el contenido
 
-## Guardar o imprimir en PDF
+- La línea del tiempo organiza las actividades del lunes al viernes y muestra únicamente horarios de inicio.
+- El martes indica que no me tocaba asistir.
+- El jueves incluye la conferencia magistral **“Construyendo tu ventaja desde cero”** y el taller **“Houston, tenemos un bug”**.
+- El viernes incluye la demostración de proyectos integradores del Área de Tecnologías de la Información y las conferencias impartidas.
+- La conferencia sobre apnea obstructiva se identifica como no realizada; solo se entregó el reconocimiento al Dr. Elías Jesús Ventura Molina.
+- La presentación anunciada de Rafa Carbajal queda pendiente de confirmar, ya que no asistió al congreso.
 
-Usa **Guardar PDF** en la barra superior. Se abre el diálogo de impresión del navegador; selecciona **Guardar como PDF**. El diseño incluye reglas de impresión para conservar imágenes y evitar dividir las tarjetas de actividad.
+Las reflexiones pueden personalizarse con recuerdos y aprendizajes propios. Las imágenes se encuentran en `Evidencias/` y se asocian con las actividades y ponentes correspondientes.
+
+## Editar el proyecto
+
+Modifica [data.js](data.js) para actualizar el programa, horarios de inicio, ponentes, reflexiones y rutas de las evidencias. La interfaz está hecha con HTML, CSS y JavaScript; no requiere instalar dependencias.
+
+## Guardar como PDF
+
+Pulsa **Guardar PDF** en la barra de navegación y selecciona **Guardar como PDF** en el diálogo de impresión del navegador.
