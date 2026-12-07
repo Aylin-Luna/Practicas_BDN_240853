@@ -9,10 +9,11 @@ Periodo: Septiembre - Diciembre 2026
 
 | No. | Nombre de la práctica | Descripción | Potenciador | Estatus | URL |
 |---|---|---|---|---|---|
-| 1. | Metodología de Evaluación de la Materia | Transcribir en libreta, comprender la metodología y fechas de evaluación de la asignatura | 5 | 🟢 Concluida | N/A |
-| 2. | Conexiones Remotas para Bases de Datos SQL | Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales | 60 | 🟢 Concluida | **[PRACTICA 02](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica02)** |
-| 3. | Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales | Crear Procedimientos Almacenados, Funciones, Tablas Derivadas, Importación de Datos en el Contexto de E-Commerce | 100 | 🟢 Concluida | **[PRACTICA 03](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica03)** |
-| 4. | Examen Práctico Instalación de PostgreSQL y MySQL en un VPS | Instalar, Configurar, Desplegar y Simular datos en los Servicios de Bases de Datos Relacionales Remotas | 100 | 🟢 Concluida | **[PRACTICA 04](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica04)** |
+| 1. | Metodología de Evaluación de la Materia | Transcribir en libreta, comprender la metodología y fechas de evaluación de la asignatura | 5 | Concluida 💚 | N/A |
+| 2. | Conexiones Remotas para Bases de Datos SQL | Crear y administrar usuarios y privilegios para conexiones desde internet o redes locales | 60 | Concluida 💚 | **[PRACTICA 02](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica02)** |
+| 3. | Manipulación de Datos en Conexiones Remotas a Bases de Datos Relacionales | Crear Procedimientos Almacenados, Funciones, Tablas Derivadas, Importación de Datos en el Contexto de E-Commerce | 100 | Concluida 💚 | **[PRACTICA 03](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica03)** |
+| 4. | Examen Práctico Instalación de PostgreSQL y MySQL en un VPS | Instalar, Configurar, Desplegar y Simular datos en los Servicios de Bases de Datos Relacionales Remotas | 100 |  Concluida 💚 | **[PRACTICA 04](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/main/Practica04)** |
+| 5. | Linea del Tiempo Congreso NEXT 2026 | Linea de tiempo sobre la semana del congreso NEXT 2026 | 100 | Concluida 💚 | **[PRACTICA 05](https://github.com/Aylin-Luna/Practicas_BDN_240853/tree/CongresoNEXT2026/CongresoNEXT2026)** |
 
 ---
 
