@@ -23,8 +23,10 @@ Las reflexiones pueden personalizarse con recuerdos y aprendizajes propios. Las 
 
 ## Editar el proyecto
 
-Modifica [data.js](data.js) para actualizar el programa, horarios de inicio, ponentes, reflexiones y rutas de las evidencias. La interfaz está hecha con HTML, CSS y JavaScript; no requiere instalar dependencias.
+Modifica [data.js](data.js) para actualizar el programa, horarios de inicio, ponentes, reflexiones y rutas de las evidencias. La interfaz está hecha con HTML, CSS y JavaScript; no requiere instalar dependencias. Aylin Esteban Luna
 
 ## Guardar como PDF
 
 Pulsa **Guardar PDF** en la barra de navegación y selecciona **Guardar como PDF** en el diálogo de impresión del navegador.
+
+
