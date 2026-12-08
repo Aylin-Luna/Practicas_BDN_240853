@@ -50,16 +50,9 @@
 
   function reflectionMarkup(item, personal) {
     const titleReflection = reflectionsByTitle[item.title];
-    const missingTopic = !item.topic || item.topic.startsWith('Información pendiente');
-    const conclusion = personal?.conclusion || item.conclusion || titleReflection?.[0] || (missingTopic
-      ? 'Información pendiente de personalizar. Añadiré aquí la idea principal que recuerdo de esta conferencia y cómo se relaciona con mi formación.'
-      : `La conferencia abordó ${item.topic}. Esta temática me interesó por su relación con los cambios y retos actuales de la tecnología. Añadiré aquí la idea específica que anoté o recuerdo de la exposición para que esta reflexión represente mi experiencia.`);
-    const interests = personal?.interests || item.interests || titleReflection?.[1] || (missingTopic
-      ? ['Concepto principal: pendiente de confirmar con mis apuntes.', 'Idea que más me llamó la atención: pendiente de personalizar.', 'Ejemplo o herramienta que recuerdo: pendiente de personalizar.']
-      : [`Tema central: ${item.topic}.`, 'Idea que más me llamó la atención: pendiente de personalizar.', 'Ejemplo o herramienta que recuerdo: pendiente de personalizar.']);
-    const challenge = personal?.challenge || item.challenge || titleReflection?.[2] || (missingTopic
-      ? 'Mi reto personal queda pendiente de personalizar con el tema y el aprendizaje que recuerdo de esta conferencia.'
-      : `Quiero profundizar en ${item.topic}. Como siguiente paso, consultaré un recurso introductorio y resumiré una aplicación relacionada con mi carrera. Mi meta es incorporar una idea de la conferencia en un ejercicio o proyecto académico.`);
+    const conclusion = personal?.conclusion || item.conclusion || titleReflection?.[0] || `La conferencia abordó ${item.topic}. Me hizo reflexionar sobre cómo este tema se relaciona con mi formación y con los retos actuales de la tecnología. Me llevo la importancia de seguir aprendiendo y de aplicar estos conocimientos con responsabilidad.`;
+    const interests = personal?.interests || item.interests || titleReflection?.[1] || [`El tema central: ${item.topic}.`, 'La relación de esta temática con mi formación.', 'Las posibles aplicaciones de estas ideas en proyectos académicos.'];
+    const challenge = personal?.challenge || item.challenge || titleReflection?.[2] || `Quiero profundizar en ${item.topic}. Buscaré un recurso introductorio y aplicaré lo aprendido en un ejercicio o proyecto académico, revisando qué resultados obtengo y qué aspectos necesito mejorar.`;
     const points = interests.map(point => `<li>${escapeHTML(point)}</li>`).join('');
     return `<details class="activity-details"><summary>Consultar mi reflexión editable</summary><div class="reflection-grid">
       <div class="reflection-block"><h4>MIS CONCLUSIONES</h4><p>${escapeHTML(conclusion)}</p></div>
